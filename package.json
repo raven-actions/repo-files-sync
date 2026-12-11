@@ -14,7 +14,7 @@
     "@octokit/plugin-throttling": "^11.0.5",
     "ajv": "^8.20.0",
     "fs-extra": "^11.4.1",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.5.1",
     "minimatch": "^11.0.10",
     "nunjucks": "^3.2.4"
   },
@@ -33,7 +33,7 @@
     "globals": "^17.15.0",
     "prettier": "^3.10.2",
     "prettier-plugin-multiline-arrays": "^4.1.11",
-    "syncpack": "^15.4.0",
+    "syncpack": "^15.5.0",
     "typescript": "^7.0.2",
     "typescript-eslint": "^8.74.0",
     "vitest": "^5.1.2"
